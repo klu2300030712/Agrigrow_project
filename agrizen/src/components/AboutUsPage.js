@@ -10,9 +10,9 @@ const TeamAvatar = styled(Avatar)(({ theme }) => ({
 }));
 
 const team = [
-  { name: 'ESLAVATH VINAATH NAIK', role: 'Founder & Lead Developer', img: '' },
-  { name: 'JYOTSNA TALASILA', role: 'UI/UX Designer', img: '' },
-  { name: 'BHARGAVI', role: 'Backend Engineer', img: '' },
+  { name: 'Tejaswi', role: 'Founder & Lead Developer', img: '' },
+  { name: 'Jyoth', role: 'UI/UX Designer', img: '' },
+  { name: 'Akhil', role: 'Backend Engineer', img: '' },
 ];
 
 const AboutUsPage = () => (

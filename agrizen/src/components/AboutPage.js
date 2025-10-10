@@ -12,7 +12,7 @@ import {
 const AboutPage = () => {
   const teamMembers = [
     {
-      name: 'Akhil',
+      name: 'Tejaswi',
       role: 'Lead Developer',
      
     },
@@ -22,7 +22,7 @@ const AboutPage = () => {
 
     },
     {
-      name: 'Tejaswi',
+      name: 'Akhil',
       role: 'Backend Developer',
       
     }
