@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  frontend:
+    build: ./agrizen
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+    networks:
+      - agrinet
+
+  backend:
+    build: ./backend
+    ports:
+      - "8080:8080"
+    networks:
+      - agrinet
+
+networks:
+  agrinet:
+    driver: bridge
